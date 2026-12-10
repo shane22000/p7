@@ -39,7 +39,7 @@ export default function RootLayout({
         {/* Clean Minimal Footer */}
         <footer className="border-t bg-background/80 backdrop-blur-sm py-6 mt-auto">
           <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-sm text-muted-foreground">
-            <p>© {new Date().getFullYear()} Ma. Kianne Shane B. Vasquez. All rights reserved.</p>
+            <p>© 2026 Ma. Kianne Shane B. Vasquez. All rights reserved.</p>
             <p>Built with Next.js &amp; Tailwind CSS</p>
           </div>
         </footer>
